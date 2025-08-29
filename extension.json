@@ -1,9 +1,9 @@
 {
-    "module": "{@name}",
-    "name": "{@nameLabel}",
-    "description": "{@description}",
-    "author": "{@author}",
-    "bundled": {@bundled},
+    "module": "FieroGroup",
+    "name": "FieroGroup",
+    "description": "Customization extension for Fiero Group.",
+    "author": "Alfréd Černý",
+    "bundled": true,
     "acceptableVersions": [
         ">=9.1.0"
     ],

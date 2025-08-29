@@ -1,0 +1,11 @@
+{
+	"color": "#7cc48e",
+	"controller": "controllers/record",
+	"iconClass": "fas fa-file-invoice-dollar",
+	"relationshipPanels": {
+		"account": {
+			"layout": "",
+			"selectPrimaryFilterName": ""
+		}
+	}
+}

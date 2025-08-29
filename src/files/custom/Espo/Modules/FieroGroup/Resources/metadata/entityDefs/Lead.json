@@ -1,0 +1,68 @@
+{
+	"fields": {
+		"sourceEntity": {
+			"entityList": [
+				"Account",
+				"Call",
+				"Email",
+				"Contact",
+				"User"
+			],
+			"type": "linkParent"
+		},
+		"urlFacebook": {
+			"type": "url"
+		},
+		"urlInstagram": {
+			"type": "url"
+		},
+		"urlLinkedIn": {
+			"type": "url"
+		},
+		"urlTwitter": {
+			"type": "url"
+		},
+		"utmMedium": {
+			"default": "Unknown",
+			"options": [
+				"Existing Opportunity",
+				"Web Contact Form",
+				"Call",
+				"Social Media DM",
+				"Social Media Comment",
+				"In-person lead intake form",
+				"In-person office drop-in",
+				"Email",
+				"Unknown"
+			],
+			"type": "enum"
+		},
+		"utmSource": {
+			"customizationDisabled": true,
+			"default": "Unknown",
+			"options": [
+				"Referral",
+				"Active Customer",
+				"Return Customer",
+				"Organic Social Media",
+				"Google Search",
+				"LinkedIn",
+				"Instagram",
+				"Facebook",
+				"Youtube",
+				"Pinterest",
+				"Twitter",
+				"Google Ads",
+				"Bing Ads",
+				"Direct Mail",
+				"Business Card",
+				"Event",
+				"Sponsored Content",
+				"TradeShow",
+				"Other",
+				"Unknown"
+			],
+			"type": "enum"
+		}
+	}
+}

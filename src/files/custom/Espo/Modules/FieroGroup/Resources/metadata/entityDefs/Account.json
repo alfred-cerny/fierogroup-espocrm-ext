@@ -1,0 +1,21 @@
+{
+	"fields": {
+		"type": {
+			"options": [
+				"__APPEND__",
+				"",
+				"Partner",
+				"Vendor"
+			],
+			"type": "multiEnum"
+		}
+	},
+	"links": {
+		"quotes": {
+			"audited": true,
+			"entity": "Quote",
+			"foreign": "account",
+			"type": "hasMany"
+		}
+	}
+}

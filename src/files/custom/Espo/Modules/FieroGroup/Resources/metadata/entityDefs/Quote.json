@@ -1,0 +1,99 @@
+{
+	"fields": {
+		"account": {
+			"type": "link"
+		},
+		"amount": {
+			"type": "currency"
+		},
+		"assignedUser": {
+			"required": true,
+			"type": "link",
+			"view": "views/fields/assigned-user"
+		},
+		"attachments": {
+			"previewSize": "medium",
+			"type": "attachmentMultiple"
+		},
+		"createdAt": {
+			"clientReadOnly": true,
+			"type": "datetime"
+		},
+		"createdBy": {
+			"clientReadOnly": true,
+			"type": "link"
+		},
+		"dateQuoted": {
+			"default": "javascript: return this.dateTime.getNow(1);",
+			"required": true,
+			"type": "datetime"
+		},
+		"description": {
+			"type": "wysiwyg"
+		},
+		"modifiedAt": {
+			"clientReadOnly": true,
+			"type": "datetime"
+		},
+		"modifiedBy": {
+			"clientReadOnly": true,
+			"type": "link"
+		},
+		"name": {
+			"trim": true,
+			"type": "varchar"
+		},
+		"status": {
+			"default": "Draft",
+			"options": [
+				"Draft",
+				"Presented",
+				"Ordered",
+				"Rejected"
+			],
+			"style": {
+				"Draft": "default",
+				"Ordered": "success",
+				"Presented": "default",
+				"Rejected": "danger"
+			},
+			"type": "enum"
+		},
+		"teams": {
+			"type": "linkMultiple"
+		}
+	},
+	"links": {
+		"account": {
+			"entity": "Account",
+			"foreign": "quotes",
+			"type": "belongsTo"
+		},
+		"assignedUser": {
+			"entity": "User",
+			"type": "belongsTo"
+		},
+		"attachments": {
+			"entity": "Attachment",
+			"foreign": "parent",
+			"layoutRelationshipsDisabled": true,
+			"relationName": "attachments",
+			"type": "hasChildren",
+			"utility": true
+		},
+		"createdBy": {
+			"entity": "User",
+			"type": "belongsTo"
+		},
+		"modifiedBy": {
+			"entity": "User",
+			"type": "belongsTo"
+		},
+		"teams": {
+			"entity": "Team",
+			"layoutRelationshipsDisabled": true,
+			"relationName": "EntityTeam",
+			"type": "hasMany"
+		}
+	}
+}

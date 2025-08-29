@@ -1,0 +1,12 @@
+{
+	"acl": true,
+	"aclPortal": false,
+	"customizable": true,
+	"disabled": false,
+	"entity": true,
+	"module": "FieroGroup",
+	"object": true,
+	"stream": true,
+	"tab": true,
+	"type": "Base"
+}

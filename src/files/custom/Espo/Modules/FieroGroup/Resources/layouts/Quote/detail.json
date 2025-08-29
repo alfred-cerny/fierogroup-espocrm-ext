@@ -1,0 +1,47 @@
+[
+	{
+		"label": "Overview",
+		"rows": [
+			[
+				{
+					"fullWidth": true,
+					"name": "name"
+				}
+			],
+			[
+				{
+					"name": "amount"
+				},
+				{
+					"name": "status"
+				}
+			],
+			[
+				{
+					"name": "account"
+				},
+				{
+					"name": "dateQuoted"
+				}
+			]
+		],
+		"style": "warning"
+	},
+	{
+		"label": "Details",
+		"rows": [
+			[
+				{
+					"fullWidth": true,
+					"name": "description"
+				}
+			],
+			[
+				{
+					"name": "attachments"
+				}
+			]
+		],
+		"style": "info"
+	}
+]

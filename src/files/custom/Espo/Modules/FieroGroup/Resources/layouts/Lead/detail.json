@@ -1,0 +1,113 @@
+[
+	{
+		"label": "Overview",
+		"rows": [
+			[
+				{
+					"name": "name",
+					"fullWidth": true
+				}
+			],
+			[
+				{
+					"name": "emailAddress"
+				},
+				{
+					"name": "phoneNumber"
+				}
+			],
+			[
+				{
+					"name": "title"
+				},
+				{
+					"name": "website"
+				}
+			],
+			[
+				{
+					"name": "address"
+				},
+				false
+			]
+		],
+		"style": "warning"
+	},
+	{
+		"label": "Details",
+		"rows": [
+			[
+				{
+					"name": "status"
+				},
+				{
+					"name": "source"
+				}
+			],
+			[
+				{
+					"name": "opportunityAmount"
+				},
+				{
+					"name": "campaign"
+				}
+			],
+			[
+				{
+					"name": "industry"
+				},
+				false
+			],
+			[
+				{
+					"fullWidth": true,
+					"name": "description"
+				}
+			]
+		],
+		"style": "info"
+	},
+	{
+		"customLabel": "Social Media",
+		"rows": [
+			[
+				{
+					"name": "urlFacebook"
+				},
+				{
+					"name": "urlInstagram"
+				}
+			],
+			[
+				{
+					"name": "urlLinkedIn"
+				},
+				{
+					"name": "urlTwitter"
+				}
+			]
+		],
+		"style": "danger"
+	},
+	{
+		"rows": [
+			[
+				{
+					"name": "sourceEntity"
+				},
+				false
+			],
+			[
+				{
+					"name": "utmSource"
+				},
+				{
+					"name": "utmMedium"
+				}
+			]
+		],
+		"style": "danger",
+		"tabBreak": true,
+		"tabLabel": "UTM Information"
+	}
+]
